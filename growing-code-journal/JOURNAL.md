@@ -46,3 +46,45 @@ Growing Code is an introductory Python project, but for me it is also an opportu
 I don't know yet whether this approach is the most efficient one or where exactly the line between useful delegation and skipping important learning experiences lies.
 
 This is something I want to observe while working on the project and reflect on again once I have finished it.
+
+## Reflection after completing the project
+
+### How I actually used AI
+
+Since Growing Code was an introduction to Python, my main focus was on learning the fundamentals of Python. The exercises themselves were relatively straightforward, especially with my previous experience in C, so AI was not needed to generate code for me.
+
+However, I still tried to integrate AI into my learning process in a meaningful way and that is how I did it.
+
+I mainly used AI as a mentor, which is something I had already been doing before this project. I asked questions about concepts and tools such as flake8, mypy, virtual environments and why they are useful in Python development.
+
+What I found particularly interesting was understanding the differences between C and Python. Coming from C, I was used to having a compiler that could catch certain mistakes before executing my program. In Python, some of these mistakes only become apparent at runtime.
+
+This helped me understand the purpose of type hints and static type checking with mypy. For example, Python itself does not prevent me from assigning a string to a variable annotated as an integer, but mypy can detect this inconsistency before I run the program.
+
+Rather than just learning how to use these tools, I wanted to understand why they exist and what problems they solve.
+
+### Reviewing my own code
+
+Another way I used AI was to review my code after implementing and testing it myself.
+
+In this project, AI was particularly useful for catching small mistakes such as typos that I had overlooked.
+
+I also used these reviews to explore different ways of writing code. For example, in exercise 7, I was interested in how defensive programming could be applied by checking for an unsupported unit early and returning from the function before continuing with the remaining logic.
+
+Although I did not adopt this alternative in my final implementation, I still found it valuable to understand the reasoning behind it.
+
+I think a code review can be useful even when it does not result in changes to the code itself. Sometimes the value lies in discovering a different way of thinking about a problem.
+
+### What I take away from this project
+
+Looking back at the four states I described before starting the project, I spent most of my time learning, practicing and reviewing.
+
+I learned new concepts with the help of AI, applied them independently and then used AI as an additional reviewer.
+
+Delegating did not really play a role in this project. There were no particularly tedious or repetitive tasks that I felt were worth delegating, and I did not need AI-generated solutions.
+
+This also means that Growing Code was not necessarily the right project to explore where the boundary between useful delegation and skipping important learning experiences lies.
+
+What I did find was that AI can contribute to my development without writing any of the actual project code.
+
+I still want to explore the delegation aspect in future projects, especially as the projects become larger and more complex.
